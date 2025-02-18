@@ -19,7 +19,6 @@ Arkbites is a website with tools for helping players of the mobile game Arknight
 
 * Logged in users can select materials from a list to add to their account for tracking
 * Logged in users can edit & delete their own materials
-* All users can view the list of available materials
 
 ## 3. Squads
 
