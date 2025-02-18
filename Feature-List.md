@@ -36,5 +36,6 @@ Arkbites is a website with tools for helping players of the mobile game Arknight
 
 ## 👀 Bonus Features
 
-* Logged in users can see how many of each material they are missing for upgrading different aspects of their operators
+* Users will have all materials pre-loaded into their account with a quantity of 0 by default
 * Users can use a recruitment filter tool to help determine which operators are recruitable in-game
+* Logged in users can see how many of each material they are missing for upgrading different aspects of their operators
