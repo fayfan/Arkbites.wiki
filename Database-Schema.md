@@ -1,1 +1,1 @@
-![Database Schema](https://github.com/user-attachments/assets/dbd19cc7-11ae-499d-b151-e52571a390b8)
+![Arkbites Database Schema](https://github.com/user-attachments/assets/dbd19cc7-11ae-499d-b151-e52571a390b8)
